@@ -1,0 +1,12 @@
+[submodule "svg-node-editor"]
+	path = svg-node-editor
+	url = https://github.com/alexanderwiebe/svg-node-editor
+[submodule "aj-starter-gold"]
+	path = aj-starter-gold
+	url = https://github.com/alexanderwiebe/aj-starter-gold
+[submodule "tmux-dev"]
+	path = tmux-dev
+	url = https://github.com/alexanderwiebe/tmux-dev
+[submodule "ai-document"]
+	path = ai-document
+	url = https://github.com/alexanderwiebe/ai-document
