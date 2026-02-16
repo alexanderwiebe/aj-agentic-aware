@@ -1,0 +1,30 @@
+{
+  "folders": [
+    {
+      "name": "aj-agentic-aware (root)",
+      "path": "."
+    },
+    {
+      "name": "svg-node-editor",
+      "path": "svg-node-editor"
+    },
+    {
+      "name": "aj-starter-gold",
+      "path": "aj-starter-gold"
+    },
+    {
+      "name": "tmux-dev",
+      "path": "tmux-dev"
+    },
+    {
+      "name": "ai-document",
+      "path": "ai-document"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.git": true
+    }
+  }
+}
